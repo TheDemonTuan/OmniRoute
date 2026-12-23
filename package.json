@@ -382,7 +382,7 @@
     "proxy-addr": "^2.0.8",
     "compression": "^1.8.2",
     "source-map-js": "^1.2.2",
-    "postcss-selector-parser": "^7.1.6",
+    "postcss-selector-parser": "^7.1.8",
     "fast-copy": "^4.1.0",
     "bcryptjs": "^3.0.3",
     "bottleneck": "^2.19.5",
